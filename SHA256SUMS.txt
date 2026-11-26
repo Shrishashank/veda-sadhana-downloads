@@ -1,0 +1,2 @@
+0d771ebcf4bb34ad3c78d3649b9de80011d78838f5ac393f7efe191a98ecff01  VedaSadhana.apk
+4f0928bb9607f68f13dd50248acbaa3f7c58cf1c717a75e5ac120e1b0b888a15  VedaSadhana-Setup.exe
